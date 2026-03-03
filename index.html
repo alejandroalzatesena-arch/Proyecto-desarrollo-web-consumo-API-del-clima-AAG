@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Detector del Clima Internacional </title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>👁️‍🗨️App Detector del Clima Internacional👁️‍🗨️</h1>
+            <form id="searchForm" class="search-bar">
+                <input type="text" id="cityInput" placeholder="Busca una ciudad (ej: Roma)..." required>
+                <button type="submit">Buscar</button>
+            </form>
+        </header>
+
+        <main id="appContent">
+            <div class="empty-state">
+                <p>Escribe el nombre de una ciudad para obtener datos meteorológicos en tiempo real.</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="scripts/service.js"></script>
+    <script src="scripts/ui.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
